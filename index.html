@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Lindo Site</title>
+    <style>
+        /* --- ESTILO (CSS) --- */
+        
+        /* Reset básico para limpar as margens do navegador */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, #4b6cb7, #182848);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Conteúdo Principal */
+        main {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        section {
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            color: #182848;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #4b6cb7;
+            padding-bottom: 0.3rem;
+        }
+
+        /* Botão Interativo */
+        .btn-container {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        button {
+            background-color: #4b6cb7;
+            color: white;
+            border: none;
+            padding: 0.8rem 1.8rem;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        button:hover {
+            background-color: #182848;
+            transform: translateY(-2px);
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.9rem;
+            background-color: #182848;
+            color: #a0aabf;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bem-vindo ao Meu Site!</h1>
+        <p>Criado com HTML, CSS e JavaScript</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Sobre este projeto</h2>
+            <p>Este é um exemplo prático de como as três tecnologias da web trabalham juntas:</p>
+            <ul>
+                <li><strong>HTML:</strong> Cria os textos, títulos e a estrutura.</li>
+                <li><strong>CSS:</strong> Cuida das cores, fontes, alinhamentos e visual.</li>
+                <li><strong>JavaScript:</strong> Adiciona interatividade e lógica.</li>
+            </ul>
+        </section>
+
+        <section class="btn-container">
+            <button id="meuBotao">Clique em mim!</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Desenvolvido por Você</p>
+    </footer>
+
+    <script>
+        // Seleciona o botão pelo ID
+        const botao = document.getElementById('meuBotao');
+
+        // Adiciona um evento de clique ao botão
+        botao.addEventListener('click', () => {
+            // Exibe um alerta na tela
+            alert('🎉 Você clicou no botão! O JavaScript está funcionando perfeitamente.');
+            
+            // Muda a cor de fundo do site aleatoriamente só para brincar
+            const cores = ['#f4f7f6', '#e3fafc', '#f3f0ff', '#ebfbee'];
+            const corAleatoria = cores[Math.floor(Math.random() * cores.length)];
+            document.body.style.backgroundColor = corAleatoria;
+        </script>
+</body>
+</html>
